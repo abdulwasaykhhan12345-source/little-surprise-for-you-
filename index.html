@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>To My Love</title>
+<meta name="claude:search" content="A pink and purple romantic surprise page. Open an envelope, answer a playful question whose No button runs away, then see a letter, photo frames and flip cards. Written in Roman Urdu, in the style of viral Instagram love websites.">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#ff4f9a;--purple:#8b3dff;--ink:#3b1452;--card:#ffffffd9}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Poppins,system-ui,sans-serif;color:var(--ink);min-height:100vh;background:linear-gradient(160deg,#ffd1e8,#e9c9ff 50%,#c7a6ff) fixed;overflow-x:hidden;text-align:center}
+h1,h2{font-family:'Dancing Script',cursive;color:#a3207f;line-height:1.2}
+button{font:600 17px Poppins,sans-serif;border:0;border-radius:40px;padding:13px 30px;cursor:pointer;color:#fff;background:linear-gradient(90deg,var(--pink),var(--purple));box-shadow:0 8px 20px #8b3dff55}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.screen{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:24px}
+.env{font-size:110px;background:none;box-shadow:none;animation:beat 1.4s infinite}
+@keyframes beat{50%{transform:scale(1.12)}}
+h1{font-size:clamp(40px,11vw,68px)}
+.row{display:flex;gap:16px;align-items:center;justify-content:center;flex-wrap:wrap;min-height:110px}
+#no{background:#fff;color:var(--purple);transition:transform .2s}
+</style>
+<section class="screen" id="s1">
+  <h1 style="font-size:clamp(32px,8vw,52px);max-width:640px">A little tiny letter from my side to the most beautiful person in my life</h1>
+  <button class="env" id="open" aria-label="Lifafa kholo">💌</button>
+  <p>Open this</p>
+</section>
+<section class="screen" id="s2" hidden>
+  <svg width="150" height="140" viewBox="0 0 150 140" role="img" aria-label="Cute panda"><circle cx="35" cy="32" r="22" fill="#2b1b35"/><circle cx="115" cy="32" r="22" fill="#2b1b35"/><ellipse cx="75" cy="76" rx="62" ry="56" fill="#fff"/><ellipse cx="50" cy="70" rx="15" ry="19" transform="rotate(35 50 70)" fill="#2b1b35"/><ellipse cx="100" cy="70" rx="15" ry="19" transform="rotate(-35 100 70)" fill="#2b1b35"/><circle cx="53" cy="68" r="7" fill="#fff"/><circle cx="97" cy="68" r="7" fill="#fff"/><circle cx="54" cy="69" r="4" fill="#2b1b35"/><circle cx="96" cy="69" r="4" fill="#2b1b35"/><ellipse cx="75" cy="91" rx="7" ry="5" fill="#2b1b35"/><path d="M63 101q6 8 12 0q6 8 12 0" fill="none" stroke="#2b1b35" stroke-width="3" stroke-linecap="round"/><circle cx="33" cy="95" r="9" fill="#ff8fbf" opacity=".7"/><circle cx="117" cy="95" r="9" fill="#ff8fbf" opacity=".7"/></svg>
+  <h1>Do you really love me?</h1>
+  <div class="row"><button id="yes">Yes ❤️</button><button id="no">No 🙄</button></div>
+  <p id="tease"></p>
+</section>
+
+<main id="s3" hidden>
+<style>
+main{max-width:680px;margin:auto;padding:40px 18px 60px}
+main section{margin-bottom:44px}
+h2{font-size:38px;margin-bottom:16px}
+.box{background:var(--card);border-radius:24px;padding:24px;box-shadow:0 10px 30px #8b3dff33}
+#letter{min-height:190px;line-height:1.7;white-space:pre-line;font-family:'Dancing Script',cursive;font-weight:700;font-size:22px;color:#c2187a;background:linear-gradient(160deg,#fff0f8,#f3e6ff);border-left:5px solid var(--pink);border-right:5px solid var(--purple);border-radius:18px;padding:22px 18px;box-shadow:inset 0 0 30px #ff4f9a26,0 0 28px #ff4f9a66}
+#letter::first-line{font-size:24px}
+</style>
+<section><h1>To my love ❤️</h1><p>I know that you will say yes to me</p></section>
+<section class="box"><h2>A letter from my heart to yours</h2><p id="letter" style="text-align:left">Dear love,</p></section>
+
+<style>
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.pol img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px}
+.pol{background:#fff;padding:10px;border-radius:8px;box-shadow:0 8px 20px #0002;transform:rotate(-3deg)}
+.pol:nth-child(even){transform:rotate(3deg)}
+.pol div{aspect-ratio:1;display:grid;place-items:center;font-size:52px;background:linear-gradient(135deg,#ffb3d5,#c9a1ff);border-radius:4px}
+.pol p{font-family:'Dancing Script',cursive;font-size:22px;margin-top:8px}
+</style>
+<section><h2>Our memories</h2>
+  <div class="gallery">
+    <div class="pol"><img src="p1.jpg" alt="Memory 1"></div>
+    <div class="pol"><img src="p2.jpg" alt="Memory 2"></div>
+    <div class="pol"><img src="p3.jpg" alt="Memory 3"></div>
+    <div class="pol"><img src="p4.jpg" alt="Memory 4"></div>
+  </div>
+</section>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.flip{min-height:130px;border-radius:20px;padding:14px;font-size:15px}
+.flip.on{position:relative;overflow:hidden;font:700 25px/1.35 'Dancing Script',cursive;color:#fff;text-shadow:0 2px 6px #5b0a5e99;background:linear-gradient(135deg,#ff4f9a,#c837c8,#8b3dff,#ff4f9a);background-size:300% 300%;border:3px solid #fff;animation:reveal .8s cubic-bezier(.2,.8,.3,1.4),flow 3s linear infinite,glow 1.6s ease-in-out infinite alternate}
+.flip.on::after{content:'';position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(100deg,transparent,#ffffff99,transparent);transform:skewX(-20deg);animation:shine 2.2s ease-in-out infinite}
+@keyframes reveal{from{transform:rotateY(90deg) scale(.6)}to{transform:none}}
+@keyframes flow{to{background-position:300% 0}}
+@keyframes glow{from{box-shadow:0 0 10px #ff4f9a}to{box-shadow:0 0 32px #ff4f9a,0 0 50px #8b3dff}}
+@keyframes shine{60%,100%{left:140%}}
+.spark{position:fixed;pointer-events:none;font-size:20px;z-index:9;animation:pop .9s ease-out forwards}
+@keyframes pop{to{transform:translate(var(--x),var(--y)) scale(1.6);opacity:0}}
+</style>
+<section><h2>Why I love you</h2><p style="margin-bottom:14px">Tap each card</p><div class="cards" id="cards"></div><p style="margin-top:18px;font:700 24px/1.5 'Dancing Script',cursive;color:#c2187a">I chose just these 4 out of a thousand, because honestly, there are so many more 💗</p></section>
+
+<section class="box"><h2>One last thing…</h2><p style="margin-bottom:18px;font:700 24px/1.6 'Dancing Script',cursive;color:#c2187a">A new year is coming, and I want to spend this one, and every year after it, with you.</p><button id="last">Tap here 🎁</button><h2 id="final" hidden style="margin-top:20px">Happy New Year, my love! I love you 💜</h2></section>
+</main>
+
+<style>
+.heart{position:fixed;bottom:-40px;pointer-events:none;animation:up linear forwards}
+@keyframes up{to{transform:translateY(-115vh) rotate(40deg);opacity:0}}
+</style>
+<script>
+const $=id=>document.getElementById(id);
+const REASONS=["The way you are 🥹","Your heart and your care for others 🤍","The happiness you bring into my life ✨","I see a future with you ♾️"];
+let stage=1,tries=0;
+function show(n){stage=n;[1,2,3].forEach(i=>$('s'+i).hidden=i!==n);scrollTo(0,0)}
+$('letter').textContent="Dear love,\n\nTo the girl my heart keeps choosing, 🥹🤍\n\nBefore anything else, I want you to know just how much you mean to me. Sometimes I find myself thinking about all the things I wish I could tell you, all the feelings I wish I could put into words and all the little moments that have made me fall for you even more. And honestly, I don't think I'll ever run out of things to adore about you. From our silliest conversations to the smallest things you do without even realising, you've given me countless reasons to smile. There are moments when I catch myself thinking about you and smiling for absolutely no reason, and then I realise that somehow you've become such a beautiful part of my everyday thoughts. I adore the way you are, your little habits, your personality, your beautiful heart and even those things you probably don't notice about yourself. I wish you could see yourself through my eyes just once because maybe then you'd understand why you're so special to me. I've wanted you, wished for you and prayed for something as beautiful as what I feel for you. And remember that little universe thing we talked about? If I had to search through every star, every galaxy and every corner of existence just to find you again, I'd do it without hesitation. I'd choose you in every universe, in every lifetime and in every possible version of this world. No matter how many times life gave me the chance to choose, my heart would still find its way back to you. 🥹♾️\n\nSweetheart, there's also something I genuinely want to apologise for. I'm sorry for all my silliness, madness, childish behaviour and those moments when I haven't acted as maturely as I should have. I know there have been times when I've taken my jokes too far, annoyed you unnecessarily, misunderstood things or made situations more difficult than they needed to be. And I know there have been moments when you've been the mature one, trying to handle everything calmly, while I've been busy being my usual chaotic self 😭. I never want my behaviour to become a reason for you to question how much I value you or how seriously I take what we have. You deserve patience, understanding, reassurance and someone who knows when to put his childishness aside and be there for you properly. I'm not claiming to be perfect, nor do I expect myself to become someone who never makes mistakes, but I genuinely want to learn, improve and become a better person, not just for you but for the beautiful future I wish to build with you. I hope you never mistake my silliness for a lack of genuine feelings because beneath all that madness is a heart that is incredibly serious about you. I've never looked at you as someone I simply want around for a temporary chapter of my life. I've wanted to make you mine, to love you properly and to build a lifetime with you. And I'm willing to face every obstacle, endure every difficult phase and work through every challenge that comes our way. I know love isn't always going to be about butterflies and beautiful moments; sometimes it'll require patience, sacrifices, understanding and choosing each other even when things aren't easy. And I want to be someone who's willing to do all of that with you. I'm sorry for every moment my childishness has overshadowed the love and sincerity I've always carried in my heart for you. 🤍\n\nThere's something else I want you to understand from the deepest part of my heart. Whenever I've told you to stay by my side, I haven't said it merely because it sounds romantic. I genuinely mean every word of it. I want you beside me through every chapter of life, through the ordinary days, the happiest occasions, the unexpected changes and even the moments when everything feels a little too difficult. I want to celebrate your achievements, listen to your endless stories, share your excitement over the smallest things and be someone you can turn to whenever life gets overwhelming. I want to know every version of you, the happiest one, the exhausted one, the emotional one, the stubborn one and even the one who doesn't feel like talking to anyone. You don't have to pretend to be strong all the time or hide the things that bother you. I want you to feel comfortable being entirely yourself around me, without feeling like you have to explain every emotion or put on a smile when you don't feel like smiling. I want to grow alongside you, learn from you, experience new things together and create memories that we'll look back on years from now with the biggest smiles on our faces. I want us to look at how far we've come and feel proud of the love, patience and effort we've put into each other. So please, stay by my side, let me stay by yours and let's give this beautiful connection every chance to become everything we've ever wished for. I'm not asking for a perfect relationship or a perfect life. I'm asking for two people who genuinely love each other and are willing to keep trying, understanding and choosing each other. 🫂💗\n\nAnd now, as we step into another year, my prettiest girl, there are so many things I wish for you. Above everything, I pray that Allah keeps you protected, blesses you with good health, fills your life with happiness and takes away every difficulty that has ever weighed on your heart. May He open doors of opportunities for you, grant you success in everything you work towards and give you countless reasons to smile. May every silent prayer of yours find its way towards something beautiful, and may your heart always find peace in whatever life brings. And if I'm allowed to be a little selfish with my prayers, I pray that I get to witness all those beautiful moments alongside you. I want to be part of your achievements, your celebrations, your milestones and all those little things that make life worth living. I want to celebrate countless New Years with you, watch us grow older together and still find a million new reasons to adore you. I don't just want you in my present; I want you in every future I can possibly imagine. I want to spend this lifetime loving you, making you feel cherished and reminding you that you've got someone who genuinely wants to stand beside you. And beyond this world, I pray that if Allah grants us the blessing of Jannah, He allows our togetherness to continue there too. A place where there are no goodbyes, no distance, no pain and no worldly obstacles separating us. May Allah keep our intentions pure, guide our hearts towards what is right, put barakah in whatever is written for us and unite us in goodness in this life and the hereafter. Ameen. 🥹🤍♾️\n\nHappy New Year, my bacheyyyy. 💍💕\n\nI don't know what every coming day has written for us, but I know what I sincerely wish for: a future where we get to experience life together, where we grow through every season and where our love becomes something even more beautiful with time. Thank you for being the person you are, for every little moment you've shared with me, for your patience, for your affection and for putting up with this ridiculously silly boy of yours. You have no idea how much happiness your presence has brought into my life. I hope you never doubt how precious you are to me or how genuinely I adore you. I want to love you in ways that make you feel safe, appreciated, respected and wanted, not just through beautiful words but through my actions too. I want to keep making you smile, keep annoying you just enough to earn those little reactions of yours and keep reminding you that you're someone I never want to take for granted.\n\nAnd lastly, if there's one thing I want you to carry with you, it's that my intentions towards you have always been sincere. I don't want a temporary place in your life; I want to build a permanent one. I want to make you my girl, my partner, my best friend and eventually the woman I get to call my wife. I want all the little dreams, silly plans, endless conversations and beautiful promises to become parts of our reality. I'm ready to put in the effort, face the uncertainties and walk through every chapter with you, as long as we're both willing to hold on to what we're building.\n\nHere's to you, to me, to us, to every memory we've made and every beautiful memory still waiting for us. In this universe and beyond, my heart will always have a special place for you. I love you endlessly, my girl. 🥹♾️🤍";
+function heart(){const h=document.createElement('span');h.className='heart';h.textContent=['💖','💜','🌸','💕'][Math.random()*4|0];h.style.left=Math.random()*95+'vw';h.style.fontSize=14+Math.random()*22+'px';h.style.animationDuration=4+Math.random()*4+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),8000)}
+setInterval(heart,450);
+function sparks(el){const r=el.getBoundingClientRect();for(let i=0;i<14;i++){const s=document.createElement('span'),a=i/14*6.283;s.className='spark';s.textContent=['💖','✨','💜','🌸'][i%4];s.style.left=r.left+r.width/2-10+'px';s.style.top=r.top+r.height/2-10+'px';s.style.setProperty('--x',Math.cos(a)*110+'px');s.style.setProperty('--y',Math.sin(a)*110+'px');document.body.appendChild(s);setTimeout(()=>s.remove(),900)}}
+const burst=()=>{for(let i=0;i<35;i++)setTimeout(heart,i*40)};
+const TEASE=["Oops! Catch me if you can 😜","Are you sure? Think again 🥺","Sorry, the No button is broken 😂","Only Yes is allowed ❤️"];
+function dodge(e){e.preventDefault();const w=Math.min(innerWidth/2-70,160);$('no').style.transform=`translate(${(Math.random()*2-1)*w}px,${(Math.random()*2-1)*90}px)`;$('tease').textContent=TEASE[tries++%TEASE.length];$('yes').style.transform=`scale(${Math.min(1+tries*.08,1.6)})`}
+['pointerenter','pointerdown','click'].forEach(t=>$('no').addEventListener(t,dodge));
+$('open').onclick=()=>{show(2);burst()};
+$('yes').onclick=()=>{show(3);burst()};
+$('last').onclick=()=>{$('final').hidden=false;burst()};
+REASONS.forEach((r,i)=>{const b=document.createElement('button');b.className='flip';b.textContent='💗 '+(i+1);b.onclick=()=>{const on=b.classList.toggle('on');b.textContent=on?r:'💗 '+(i+1);if(on)sparks(b)};$('cards').appendChild(b)});
+const start=d=>{if(d.stage>1)show(d.stage)};
+window.claude?.hot?.snapshot(()=>({stage}));
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+</script>
+</body>
+</html>
